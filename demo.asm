@@ -1,0 +1,7 @@
+LD R1, R0, 0
+LD R2, R0, 1
+ADD R3, R1, R2
+SUB R2, R1, R2
+ST R3, R0, 2
+ST R2, R0, 3
+
